@@ -1,3 +1,7 @@
 web: bin/rails server
+
 css: yarn build:css --watch
+admin_css: yarn build:admin:css --watch
+
 js: yarn build --watch
+admin_js: yarn build:admin:js --watch
